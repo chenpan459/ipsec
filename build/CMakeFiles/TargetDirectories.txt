@@ -1,7 +1,0 @@
-/home/cp/work2/ipsec/build/CMakeFiles/ipsec-daemon.dir
-/home/cp/work2/ipsec/build/CMakeFiles/edit_cache.dir
-/home/cp/work2/ipsec/build/CMakeFiles/rebuild_cache.dir
-/home/cp/work2/ipsec/build/CMakeFiles/list_install_components.dir
-/home/cp/work2/ipsec/build/CMakeFiles/install.dir
-/home/cp/work2/ipsec/build/CMakeFiles/install/local.dir
-/home/cp/work2/ipsec/build/CMakeFiles/install/strip.dir

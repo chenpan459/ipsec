@@ -1,0 +1,29 @@
+# CMake / 编译输出
+build/
+cmake-build-*/
+out/
+
+# 可执行文件与库
+ipsec-daemon
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# 依赖与缓存
+.cache/
+compile_commands.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 调试与测试产物
+*.dSYM/
+core
+vgcore.*
