@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/ipsec-daemon.dir/config/config_center.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/config/config_center.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/crypto/crypto_provider.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/crypto/crypto_provider.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_manager.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_manager.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_nat_t.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_nat_t.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_payload_builder.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_payload_builder.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_payload_parser.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_payload_parser.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_rekey.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_rekey.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_retransmit.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_retransmit.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_session.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_session.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_state_machine.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/ike/ike_state_machine.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/main.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/main.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/netlink/xfrm_handler.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/netlink/xfrm_handler.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/sa/child_sa.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/sa/child_sa.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/sa/ike_sa.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/sa/ike_sa.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/sa/sa_database.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/sa/sa_database.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/timer/timer_wheel.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/timer/timer_wheel.cpp.o.d"
+  "CMakeFiles/ipsec-daemon.dir/transport/udp_transport.cpp.o"
+  "CMakeFiles/ipsec-daemon.dir/transport/udp_transport.cpp.o.d"
+  "ipsec-daemon"
+  "ipsec-daemon.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/ipsec-daemon.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
